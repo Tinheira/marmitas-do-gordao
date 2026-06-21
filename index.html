@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Marmitex do Gordão | Marmita Caseira em Atibaia - Entrega das 11h às 15h</title>
+  <meta name="description" content="Marmitas caseiras e saborosas em Atibaia, bairro Alvinópolis. Entregamos das 11h às 15h de segunda a sábado. Peça pelo WhatsApp (11) 96325-4455 ou iFood!">
+  <meta name="keywords" content="marmita atibaia, marmitex atibaia, marmita caseira atibaia, almoço atibaia, entrega marmita, marmitex gordao, comida caseira atibaia, alvinopolis atibaia">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Marmitex do Gordão">
+  <meta name="geo.region" content="BR-SP">
+  <meta name="geo.placename" content="Atibaia, São Paulo">
+  <meta property="og:type" content="restaurant.restaurant">
+  <meta property="og:title" content="Marmitex do Gordão | Marmita Caseira em Atibaia">
+  <meta property="og:description" content="Marmitas deliciosas feitas com carinho. Entrega das 11h às 15h, segunda a sábado em Atibaia.">
+  <meta property="og:image" content="og-image.jpg">
+  <meta property="og:url" content="https://marmitexdogordao.com.br/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://marmitexdogordao.com.br/">
+  <!-- Font Awesome 6 Free -->
+  <link rel="icon" type="image/png" href="logoatuwa.png">
+  <link rel="apple-touch-icon" href="logoatuwa.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEstablishment",
+    "name": "Marmitex do Gordão",
+    "description": "Marmitas caseiras saborosas em Atibaia. Entregamos das 11h às 15h, de segunda a sábado.",
+    "telephone": "+55-11-96325-4455",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Alvinópolis",
+      "addressLocality": "Atibaia",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "11:00",
+      "closes": "15:00"
+    }],
+    "servesCuisine": "Brazilian",
+    "priceRange": "R$ 18 - R$ 35",
+    "hasMenu": "https://marmitexdogordao.com.br/#cardapio"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="#inicio" class="header__logo">
+        <img src="logoatuwa.png" alt="Marmitex do Gordão" class="header__logo-img">
+      </a>
+      <nav class="header__nav" id="nav" aria-label="Navegação principal">
+        <a href="#inicio" class="nav__link">Início</a>
+        <a href="#cardapio" class="nav__link">Cardápio</a>
+        <a href="#como-pedir" class="nav__link">Como Pedir</a>
+        <a href="#contato" class="nav__link">Contato</a>
+      </nav>
+      <div class="header__actions">
+        <div class="status-badge" id="statusBadge">
+          <span class="status-dot"></span>
+          <span id="statusText">Verificando...</span>
+        </div>
+        <button type="button" class="cart-btn" id="cartBtn" aria-label="Abrir carrinho">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="container">
+      <div class="hero__content">
+        <h1 class="hero__title">
+          Marmita Caseira<br>
+          <span>de Verdade</span>
+        </h1>
+        <p class="hero__sub">
+          Feita com carinho, sabor de casa e porção generosa.<br>
+          Entrega das <strong>11h às 15h</strong>, de segunda a sábado.
+        </p>
+        <div class="hero__info">
+          <div class="hero__info-item"><i class="fa-solid fa-clock"></i> 11h – 15h</div>
+          <div class="hero__info-sep"></div>
+          <div class="hero__info-item"><i class="fa-solid fa-calendar-days"></i> Seg a Sáb</div>
+          <div class="hero__info-sep"></div>
+          <div class="hero__info-item"><i class="fa-brands fa-whatsapp"></i> (11) 96325-4455</div>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <img src="logoatuwa.png" alt="Marmitex do Gordão" class="hero__logo-img">
+      </div>
+    </div>
+    <div class="hero__wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#FFF9F7"/></svg>
+    </div>
+  </section>
+
+
+  <!-- DIFERENCIAIS -->
+  <section class="features" id="diferenciais">
+    <div class="container">
+      <h2 class="section-title">Por que escolher o <span>Gordão?</span></h2>
+      <div class="features__grid">
+        <article class="feature-card reveal">
+          <div class="feature-card__icon"><i class="fa-solid fa-heart"></i></div>
+          <h3>Feito com carinho</h3>
+          <p>Cada marmita preparada diariamente com ingredientes frescos e tempero caseiro de verdade.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-card__icon"><i class="fa-solid fa-weight-scale"></i></div>
+          <h3>Porção generosa</h3>
+          <p>Nada de marmita pela metade. Aqui você sai satisfeito, é dose de gordão!</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-card__icon"><i class="fa-solid fa-truck-fast"></i></div>
+          <h3>Entrega rápida</h3>
+          <p>Sua marmita chega quentinha das 11h às 15h, de segunda a sábado.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-card__icon"><i class="fa-solid fa-sliders"></i></div>
+          <h3>Do seu jeito</h3>
+          <p>Não gosta de algum ingrediente? Retire na hora do pedido, sem custo extra.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-card__icon"><i class="fa-solid fa-credit-card"></i></div>
+          <h3>Fácil de pagar</h3>
+          <p>Aceitamos PIX, dinheiro, débito e crédito. Praticidade total pra você.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARDÁPIO -->
+  <section class="menu" id="cardapio">
+    <div class="container">
+      <h2 class="section-title">Nosso <span>Cardápio</span></h2>
+      <p class="section-sub">Monte sua marmita do jeito que preferir. Clique em "Personalizar" para remover ingredientes.</p>
+      <div class="menu__filters" role="group" aria-label="Filtrar cardápio">
+        <button type="button" class="filter-btn active" data-filter="all">Todos</button>
+        <button type="button" class="filter-btn" data-filter="marmita">Marmitas</button>
+        <button type="button" class="filter-btn" data-filter="fit">Fit</button>
+        <button type="button" class="filter-btn" data-filter="especial">Especiais</button>
+      </div>
+      <div class="menu__grid" id="menuGrid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- COMO PEDIR -->
+  <section class="how-to" id="como-pedir">
+    <div class="container">
+      <h2 class="section-title">Como <span>Pedir?</span></h2>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step__num">1</div>
+          <div class="step__icon"><i class="fa-solid fa-cart-shopping"></i></div>
+          <h3>Monte o carrinho</h3>
+          <p>Escolha sua marmita, personalize os ingredientes e adicione ao carrinho.</p>
+        </div>
+        <div class="step__arrow" aria-hidden="true"><i class="fa-solid fa-chevron-right"></i></div>
+        <div class="step reveal">
+          <div class="step__num">2</div>
+          <div class="step__icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <h3>Envie o pedido</h3>
+          <p>Clique em "Finalizar Pedido" — vai direto pro nosso WhatsApp.</p>
+        </div>
+        <div class="step__arrow" aria-hidden="true"><i class="fa-solid fa-chevron-right"></i></div>
+        <div class="step reveal">
+          <div class="step__num">3</div>
+          <div class="step__icon"><i class="fa-solid fa-circle-check"></i></div>
+          <h3>Aguarde quentinho</h3>
+          <p>Confirmamos e sua marmita chega até você!</p>
+        </div>
+      </div>
+      <div class="payments">
+        <h3>Formas de pagamento</h3>
+        <div class="payments__grid">
+          <div class="payment-item"><i class="fa-solid fa-bolt"></i> PIX</div>
+          <div class="payment-item"><i class="fa-solid fa-money-bill-wave"></i> Dinheiro</div>
+          <div class="payment-item"><i class="fa-solid fa-credit-card"></i> Débito</div>
+          <div class="payment-item"><i class="fa-solid fa-credit-card"></i> Crédito</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="reviews" id="depoimentos">
+    <div class="container">
+      <h2 class="section-title">O que dizem nossos <span>Clientes</span></h2>
+  </div>
+  <div class="reviews__track-wrap">
+    <div class="reviews__track">
+      <div class="review-card"><div class="review__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="review__text">"Melhor marmita de Atibaia! Chegou quentinha e a porção é enorme. Já sou cliente há 2 anos e nunca decepciona."</p><div class="review__author"><div class="review__avatar">M</div><div class="review__info"><strong>Marcos T.</strong><span>via Google · 2024</span></div></div></div>
+      <div class="review-card"><div class="review__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="review__text">"Peço toda semana. O Gordão capricha no tempero e a entrega sempre chega no horário. Recomendo demais pra quem mora no Alvinópolis!"</p><div class="review__author"><div class="review__avatar">A</div><div class="review__info"><strong>Ana Paula R.</strong><span>via iFood · 2024</span></div></div></div>
+      <div class="review-card"><div class="review__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="review__text">"Comida caseira de verdade, sem frescura. Preço justo e dá pra personalizar. Minha família toda pede a marmita família todo sábado!"</p><div class="review__author"><div class="review__avatar">C</div><div class="review__info"><strong>Carlos E.</strong><span>via Google · 2023</span></div></div></div>
+      <div class="review-card"><div class="review__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="review__text">"Melhor marmita de Atibaia! Chegou quentinha e a porção é enorme. Já sou cliente há 2 anos e nunca decepciona."</p><div class="review__author"><div class="review__avatar">M</div><div class="review__info"><strong>Marcos T.</strong><span>via Google · 2024</span></div></div></div>
+      <div class="review-card"><div class="review__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="review__text">"Peço toda semana. O Gordão capricha no tempero e a entrega sempre chega no horário. Recomendo demais pra quem mora no Alvinópolis!"</p><div class="review__author"><div class="review__avatar">A</div><div class="review__info"><strong>Ana Paula R.</strong><span>via iFood · 2024</span></div></div></div>
+      <div class="review-card"><div class="review__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="review__text">"Comida caseira de verdade, sem frescura. Preço justo e dá pra personalizar. Minha família toda pede a marmita família todo sábado!"</p><div class="review__author"><div class="review__avatar">C</div><div class="review__info"><strong>Carlos E.</strong><span>via Google · 2023</span></div></div></div>
+      <div class="review-card"><div class="review__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="review__text">"Melhor marmita de Atibaia! Chegou quentinha e a porção é enorme. Já sou cliente há 2 anos e nunca decepciona."</p><div class="review__author"><div class="review__avatar">M</div><div class="review__info"><strong>Marcos T.</strong><span>via Google · 2024</span></div></div></div>
+      <div class="review-card"><div class="review__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="review__text">"Peço toda semana. O Gordão capricha no tempero e a entrega sempre chega no horário. Recomendo demais pra quem mora no Alvinópolis!"</p><div class="review__author"><div class="review__avatar">A</div><div class="review__info"><strong>Ana Paula R.</strong><span>via iFood · 2024</span></div></div></div>
+      <div class="review-card"><div class="review__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="review__text">"Comida caseira de verdade, sem frescura. Preço justo e dá pra personalizar. Minha família toda pede a marmita família todo sábado!"</p><div class="review__author"><div class="review__avatar">C</div><div class="review__info"><strong>Carlos E.</strong><span>via Google · 2023</span></div></div></div>
+      <div class="review-card"><div class="review__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="review__text">"Melhor marmita de Atibaia! Chegou quentinha e a porção é enorme. Já sou cliente há 2 anos e nunca decepciona."</p><div class="review__author"><div class="review__avatar">M</div><div class="review__info"><strong>Marcos T.</strong><span>via Google · 2024</span></div></div></div>
+      <div class="review-card"><div class="review__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="review__text">"Peço toda semana. O Gordão capricha no tempero e a entrega sempre chega no horário. Recomendo demais pra quem mora no Alvinópolis!"</p><div class="review__author"><div class="review__avatar">A</div><div class="review__info"><strong>Ana Paula R.</strong><span>via iFood · 2024</span></div></div></div>
+      <div class="review-card"><div class="review__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="review__text">"Comida caseira de verdade, sem frescura. Preço justo e dá pra personalizar. Minha família toda pede a marmita família todo sábado!"</p><div class="review__author"><div class="review__avatar">C</div><div class="review__info"><strong>Carlos E.</strong><span>via Google · 2023</span></div></div></div>
+    </div>
+  </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contact" id="contato">
+    <div class="container">
+      <h2 class="section-title">Fale com a <span>Gente</span></h2>
+      <div class="contact__grid">
+        <div class="contact__cards">
+          <div class="contact-card reveal">
+            <div class="contact-card__icon"><i class="fa-solid fa-location-dot"></i></div>
+            <h3>Onde Estamos</h3>
+            <p>Alvinópolis, Atibaia – SP</p>
+          </div>
+          <div class="contact-card reveal">
+            <div class="contact-card__icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <h3>WhatsApp</h3>
+            <a href="https://wa.me/5511963254455" target="_blank" rel="noopener">(11) 96325-4455</a>
+          </div>
+          <div class="contact-card reveal">
+            <div class="contact-card__icon"><i class="fa-solid fa-clock"></i></div>
+            <h3>Horário</h3>
+            <p>Seg a Sáb: <strong>11h às 15h</strong></p>
+            <p class="closed-note">Dom: Fechado</p>
+          </div>
+          <div class="contact-card reveal">
+            <div class="contact-card__icon"><i class="fa-solid fa-motorcycle"></i></div>
+            <h3>Também no iFood</h3>
+            <a href="https://www.ifood.com.br" target="_blank" rel="noopener" class="ifood-link">Abrir no iFood →</a>
+          </div>
+        </div>
+        <div class="contact__map reveal">
+          <div class="map-real">
+            <iframe
+              src="https://maps.google.com/maps?q=Alvin%C3%B3polis%2C+Atibaia+-+SP&output=embed&z=15&hl=pt-BR"
+              title="Localização do Marmitex do Gordão"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+            <a href="https://maps.google.com/?q=Alvinópolis,Atibaia,SP"
+               target="_blank" rel="noopener" class="map-real__link">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Abrir no Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__brand">
+          <img src="logoatuwa.png" alt="Marmitex do Gordão" class="footer__logo-img">
+          <p>Comida caseira com amor e qualidade. Atibaia – SP.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Links</h4>
+          <a href="#cardapio"><i class="fa-solid fa-utensils"></i> Cardápio</a>
+          <a href="#como-pedir"><i class="fa-solid fa-circle-question"></i> Como Pedir</a>
+          <a href="#contato"><i class="fa-solid fa-envelope"></i> Contato</a>
+        </div>
+        <div class="footer__contact">
+          <h4>Contato</h4>
+          <a href="https://wa.me/5511963254455" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> (11) 96325-4455
+          </a>
+          <p><i class="fa-solid fa-location-dot"></i> Alvinópolis, Atibaia – SP</p>
+          <p><i class="fa-solid fa-clock"></i> Seg–Sáb: 11h às 15h</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Marmitex do Gordão. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART SIDEBAR -->
+  <aside class="cart-sidebar" id="cartSidebar" aria-label="Carrinho de compras" aria-hidden="true">
+    <div class="cart-sidebar__header">
+      <h2><i class="fa-solid fa-cart-shopping"></i> Meu Carrinho</h2>
+      <button type="button" class="icon-close" id="cartClose" aria-label="Fechar carrinho">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="cart-sidebar__items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <div class="cart-empty__icon"><i class="fa-solid fa-cart-shopping"></i></div>
+        <p>Seu carrinho está vazio</p>
+        <button type="button" class="btn btn--primary" id="shopNowBtn">
+          <i class="fa-solid fa-utensils"></i> Ver Cardápio
+        </button>
+      </div>
+    </div>
+    <div class="cart-sidebar__footer" id="cartFooter" hidden>
+      <div class="cart-total">
+        <span>Total:</span>
+        <strong id="cartTotal">R$ 0,00</strong>
+      </div>
+      <div class="cart-obs">
+        <label for="cartObs">
+          <i class="fa-solid fa-location-dot"></i> Endereço / Observação:
+        </label>
+        <textarea id="cartObs" placeholder="Endereço de entrega, ponto de referência, observações..." rows="3"></textarea>
+      </div>
+      <button type="button" class="btn btn--whatsapp btn--full" id="checkoutBtn">
+        <i class="fa-brands fa-whatsapp"></i> Finalizar pelo WhatsApp
+      </button>
+    </div>
+  </aside>
+  <div class="overlay" id="cartOverlay"></div>
+
+  <!-- MODAL PERSONALIZAR -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal__content">
+      <div class="modal__header">
+        <h2 id="modalTitle">Personalizar</h2>
+        <button type="button" class="icon-close" id="modalClose" aria-label="Fechar">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal__body" id="modalBody"></div>
+      <div class="modal__footer">
+        <div class="modal__price">Total: <strong id="modalPrice">R$ 0,00</strong></div>
+        <div class="modal__qty">
+          <button type="button" class="qty-btn" id="qtyMinus" aria-label="Diminuir">
+            <i class="fa-solid fa-minus"></i>
+          </button>
+          <span id="qtyValue" aria-live="polite">1</span>
+          <button type="button" class="qty-btn" id="qtyPlus" aria-label="Aumentar">
+            <i class="fa-solid fa-plus"></i>
+          </button>
+        </div>
+        <button type="button" class="btn btn--primary" id="addToCartBtn">
+          <i class="fa-solid fa-cart-plus"></i> Adicionar
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="overlay" id="modalOverlay"></div>
+
+  <!-- FLOAT WHATSAPP -->
+  <a href="https://wa.me/5511963254455?text=Olá!%20Quero%20fazer%20um%20pedido%20🍱"
+     class="float-wa" target="_blank" rel="noopener noreferrer" aria-label="Falar pelo WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="float-wa__tip">Falar no WhatsApp</span>
+  </a>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
